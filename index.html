@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Ghost Talk: Private messages, no number</title>
+<meta name="description" content="A private messenger for iPhone and iPad with no phone number and no account. End-to-end encrypted messages that disappear within 24 hours.">
+<link rel="canonical" href="https://ghosttalk.relayghostecc.net/">
+<meta name="theme-color" content="#060a13">
+<meta name="apple-itunes-app" content="app-id=6826897860">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ghost Talk">
+<meta property="og:title" content="Ghost Talk: Private messages, no number">
+<meta property="og:description" content="A private messenger for iPhone and iPad with no phone number and no account. End-to-end encrypted messages that disappear within 24 hours.">
+<meta property="og:url" content="https://ghosttalk.relayghostecc.net/">
+<meta property="og:image" content="https://ghosttalk.relayghostecc.net/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/lm-roman-17.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Ghost Talk", "alternateName": "Ghost Talk: Private Messenger", "operatingSystem": "iOS 17 or later", "applicationCategory": "CommunicationApplication", "url": "https://ghosttalk.relayghostecc.net/", "downloadUrl": "https://apps.apple.com/app/id6826897860", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "A private messenger for iPhone and iPad with no phone number and no account. End-to-end encrypted messages that disappear within 24 hours."}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="36" height="36">Ghost Talk</a>
+    <nav class="nav" aria-label="Main">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a class="button button-small" href="https://apps.apple.com/app/id6826897860">App Store</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>A messenger<br>that forgets.</h1>
+      <p class="lead">No phone number, no account. Ghost Talk keeps your conversations end-to-end encrypted, then lets them disappear within 24&nbsp;hours.</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/app/id6826897860"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download on the App Store</a>
+        <a class="text-link" href="#film">Watch the 24-second film</a>
+      </div>
+      <p class="quiet">Free for iPhone and iPad with iOS 17 or later. No ads, no tracking. Android is on its way.</p>
+    </div>
+    <div class="demo">
+      <div class="demo-panel" role="region" aria-label="Demo: a chat where every message disappears after a few seconds">
+        <div class="demo-head">
+          <div class="demo-avatar" aria-hidden="true">M</div>
+          <div>
+            <div class="demo-name">Mila</div>
+            <div class="demo-state">Verified contact, end-to-end encrypted</div>
+          </div>
+        </div>
+        <div class="demo-log" data-demo-log aria-live="off"></div>
+        <form class="demo-compose" data-demo-form>
+          <input type="text" maxlength="140" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Type something. It won&rsquo;t stay." aria-label="Write a demo message">
+          <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+        </form>
+      </div>
+      <p class="demo-note">This demo runs only in your browser. Nothing you type leaves this page.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="server">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What the server sees</h2>
+      <p class="lead">Messages pass through a relay server on their way to your contact. This is everything it has, and everything it doesn&rsquo;t.</p>
+    </div>
+    <div class="ledger">
+      <div class="sees">
+        <h3>The server sees</h3>
+        <ul>
+          <li>Random mailbox IDs that aren&rsquo;t linked to you</li>
+          <li>Encrypted messages, held in memory until delivered, for 24 hours at most</li>
+          <li>An IP address, the time and the size of each request, used in memory to stop abuse</li>
+          <li>A notification token, only if you turn notifications on</li>
+        </ul>
+      </div>
+      <div class="never">
+        <h3>The server never sees</h3>
+        <ul>
+          <li>Your phone number or email. Ghost Talk never asks for them.</li>
+          <li>Your Ghost ID, your name or your contacts</li>
+          <li>Who you talk to</li>
+          <li>What you write, say, show or send</li>
+          <li>Which groups exist and who is in them</li>
+        </ul>
+      </div>
+    </div>
+    <p class="quiet ledger-note">Every detail, including how long each piece is kept, is in the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+
+<section class="section" id="connect">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Nobody can message you uninvited</h2>
+      <p class="lead">There&rsquo;s no directory to search and no number to guess. Every contact starts with an invitation you give or a request you accept.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <h3>Create your Ghost ID</h3>
+        <p>It&rsquo;s made on your phone from a key that never leaves it. No sign-up, nothing to confirm.</p>
+        <p class="sample" aria-label="Example Ghost ID">GHOST<br>7F3A 91C2 4D8E B605<br>2C19 E7A0 58D3 0F6B</p>
+      </li>
+      <li>
+        <h3>Share a one-time invitation</h3>
+        <p>Read out a 10-character code, show the QR code or send the link. It works once. Or turn on a contact address: a lasting code that people use to send you requests you accept or decline.</p>
+        <p class="sample" aria-label="Example invitation code">7KQ4M-9XD2P</p>
+      </li>
+      <li>
+        <h3>Compare safety numbers</h3>
+        <p>Chat right away, then scan each other&rsquo;s code when you meet. When the numbers match, you know nobody is in between.</p>
+        <p class="sample" aria-label="Example safety number">48213 90571 33820 61447<br>09836 27154 70392 &hellip;</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap features">
+    <div class="section-head">
+      <h2>Everything a messenger needs. Nothing it keeps.</h2>
+      <p class="lead">The features you&rsquo;d expect, built so they don&rsquo;t leave a trail.</p>
+    </div>
+    <dl class="feature-list">
+      <div><dt>Groups of up to 20</dt><dd>Every message is encrypted separately for each member, so the server never learns a group exists.</dd></div>
+      <div><dt>Voice messages</dt><dd>Up to 90 seconds, recorded straight into memory and never saved as a file.</dd></div>
+      <div><dt>Photos without location</dt><dd>Camera and GPS details are removed before a photo leaves your phone.</dd></div>
+      <div><dt>Files up to 4&nbsp;MB</dt><dd>A received file leaves the app only if you save it.</dd></div>
+      <div><dt>Replies, reactions and edits</dt><dd>Fix a message within 15 minutes, or delete it for everyone and take it back from every phone it reached.</dd></div>
+      <div><dt>Your own timer</dt><dd>From 30 seconds to 24 hours, shared by everyone in the chat.</dd></div>
+      <div><dt>A lock of its own</dt><dd>Face ID, or an app passcode separate from your phone&rsquo;s, with optional erase after 10 wrong tries.</dd></div>
+      <div><dt>Post-quantum encryption</dt><dd>Built on libsignal, the open-source library behind the Signal Protocol, with PQXDH and the SPQR ratchet.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="film">
+  <div class="wrap film">
+    <video data-film src="assets/video/ghost-talk-film-vertical.mp4" poster="assets/video/poster-vertical.jpg" muted loop playsinline controls preload="metadata" aria-label="Ghost Talk film, 24 seconds, captions on screen"></video>
+    <div>
+      <div class="section-head">
+        <h2>Ghost Talk in 24 seconds</h2>
+        <p class="lead">Made for sharing. Take the vertical film for stories and reels, or the square one for feeds.</p>
+      </div>
+      <div class="downloads">
+        <a class="text-link" href="assets/video/ghost-talk-film-vertical.mp4" download>Vertical film, 9:16 MP4</a>
+        <a class="text-link" href="assets/video/ghost-talk-film-square.mp4" download>Square film, 1:1 MP4</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq">
+    <div class="section-head"><h2>Questions</h2></div>
+    <div>
+      <details><summary>Is Ghost Talk really free?</summary><p>Yes. No ads, no subscriptions, no in-app purchases, and no data to sell.</p></details>
+      <details><summary>Can anyone read my messages?</summary><p>Only the person you send them to. Messages are encrypted on your phone and can be opened only on theirs. The server passes along data it can&rsquo;t read.</p></details>
+      <details><summary>What happens if I lose my phone?</summary><p>Your Ghost ID and keys are gone with it, by design. There are no backups, so nobody else can restore them either. Create a new Ghost ID and reconnect with your contacts.</p></details>
+      <details><summary>Where do messages go when they disappear?</summary><p>Nowhere. Messages live only in the app&rsquo;s memory and are never written to storage. When their time is up, or when the app is closed, they&rsquo;re gone.</p></details>
+      <details><summary>Why does it ask for the camera and microphone?</summary><p>The camera scans invitation and safety codes, and the microphone records voice messages. Each is used only while you do that.</p></details>
+      <details><summary>Is there an Android version?</summary><p>It&rsquo;s on its way, and it works with the iPhone app, groups included.</p></details>
+      <details><summary>Can I check how it works?</summary><p>Yes. The app and the server are open source under the AGPL-3.0. <a href="https://github.com/popoviclazar/ghostecc">Read the code</a>.</p></details>
+      <details><summary>How do I report abuse?</summary><p>In the chat, open the details and choose Report abuse. The contact is blocked at once. Then write to <a href="mailto:ghosttalksupport@proton.me">ghosttalksupport@proton.me</a> and describe what happened.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section closing">
+  <div class="wrap">
+    <h2>Say it. Then let it go.</h2>
+    <a class="button" href="https://apps.apple.com/app/id6826897860"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download on the App Store</a>
+    <p class="quiet">Free for iPhone and iPad with iOS 17 or later.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="36" height="36">Ghost Talk</a>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/popoviclazar/ghostecc">Source code</a>
+      <a href="https://apps.apple.com/app/id6826897860">App Store</a>
+    </nav>
+    <p class="quiet">&copy; <span data-year>2026</span> Ghost Talk. This website uses no cookies, analytics or third-party content.</p>
+  </div>
+</footer>
+</body>
+</html>

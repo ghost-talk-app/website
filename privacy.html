@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Privacy policy | Ghost Talk</title>
+<meta name="description" content="Exactly which data Ghost Talk handles, where it lives and for how long.">
+<link rel="canonical" href="https://ghosttalk.relayghostecc.net/privacy.html">
+<meta name="theme-color" content="#060a13">
+<meta name="apple-itunes-app" content="app-id=6826897860">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ghost Talk">
+<meta property="og:title" content="Privacy policy | Ghost Talk">
+<meta property="og:description" content="Exactly which data Ghost Talk handles, where it lives and for how long.">
+<meta property="og:url" content="https://ghosttalk.relayghostecc.net/privacy.html">
+<meta property="og:image" content="https://ghosttalk.relayghostecc.net/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/lm-roman-17.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="36" height="36">Ghost Talk</a>
+    <nav class="nav" aria-label="Main">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a class="button button-small" href="https://apps.apple.com/app/id6826897860">App Store</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="doc">
+  <div class="wrap">
+    <article data-lang-block="en" lang="en">
+<h1>Privacy policy</h1>
+<p class="updated">Updated December 19, 2026</p>
+<p class="summary">Ghost Talk has no accounts, phone numbers or email addresses. Messages are end-to-end encrypted with libsignal, so neither we nor the server can read them. This policy lists exactly which data exists and where.</p>
+
+<h2>Who is responsible</h2>
+<p>Ghost Talk is made and operated by an independent developer, who is listed as the seller on the App Store and as the developer on Google Play. For anything about privacy, write to <a href="mailto:ghosttalksupport@proton.me">ghosttalksupport@proton.me</a>.</p>
+
+<h2>On your device</h2>
+<ul>
+<li>Your identity key and cryptographic state, your contacts with the names you give them, mailbox keys and settings. They stay on that device only, without sync or backups: on iPhone in the iOS Keychain (no iCloud), on Android encrypted with a key from the Android Keystore, in a folder excluded from backups and device transfers.</li>
+<li>Messages, photos, voice messages and files exist only in the app&rsquo;s memory, for 24 hours at most, and are never written to storage. Voice messages are recorded straight into memory. Location and camera data are removed from photos before sending. A received file leaves the app only if you save or share it.</li>
+<li>The camera and microphone are used only while you scan an invitation or safety code, or record a voice message, and only with your permission. QR codes are read on the device.</li>
+<li>Groups you belong to (name, members and their public keys) are stored only on your device. The server doesn&rsquo;t know a group exists: each group message is encrypted and sent separately to every member.</li>
+<li>Contact requests you receive (the name and note written by the sender) stay on your device until you accept or decline them, for 7 days at most. Declining deletes the request; the sender isn&rsquo;t told.</li>
+<li><strong>Read receipts</strong>, only if you turn them on: the app tells your contact, end-to-end encrypted, which of their messages you have read. The server sees them as any other encrypted message.</li>
+</ul>
+
+<h2>On the relay server</h2>
+<ul>
+<li><strong>Mailboxes:</strong> random identifiers and public keys of the mailboxes your messages arrive through. They aren&rsquo;t linked to your Ghost ID, name or device. A mailbox unused for 60 days is deleted.</li>
+<li><strong>Invitations:</strong> encrypted one-time invitations, until used or for 7 days at most. The server can&rsquo;t read them.</li>
+<li><strong>Invitation codes:</strong> when you create an invitation, the app also stores the invitation link, encrypted with a key derived from a 10-character code, under a lookup value derived from the same code. The code itself never reaches the server, so it can&rsquo;t read the link. This is deleted when the invitation is used or cancelled, and after 24 hours at most.</li>
+<li><strong>Contact address</strong>, only if you turn it on: a mailbox that accepts only contact requests, and the address link encrypted with a key derived from a 10-character code, exactly like an invitation code. The code is kept for 30 days at most and renewed by the app while the address is on; changing or turning off the address deletes it at once. Requests are encrypted for you (the server sees neither the name nor the note) and wait on the server until your app fetches them, for 7 days at most. The server limits how many requests one address receives.</li>
+<li><strong>Messages:</strong> encrypted messages, kept only in the server&rsquo;s memory until your contact fetches them, for 24 hours at most. They are never written to disk.</li>
+<li><strong>Notifications</strong>, only if you turn them on: your device&rsquo;s notification token (Apple&rsquo;s on iPhone, a Firebase Cloud Messaging token on Android), kept only in memory so the server can say &ldquo;New message&rdquo; and how many there are. The notification never contains a name, Ghost ID or content. Turning notifications off removes the token.</li>
+<li><strong>Technical data:</strong> like any internet service, the server sees the IP address, time and size of encrypted requests. The IP address is used in memory to prevent abuse. There are no access logs; an IP address can appear only in system error records, which are deleted automatically within 7 days.</li>
+</ul>
+
+<h2>What we don&rsquo;t collect</h2>
+<p>No accounts, phone numbers, email addresses, address books, location, analytics, ads or tracking. The only third-party library that sends data off the device is Firebase Cloud Messaging in the Android app, and only if you turn notifications on; Firebase Analytics and the advertising ID are not used. We don&rsquo;t sell data or share it for advertising.</p>
+
+<h2>Service providers</h2>
+<ul>
+<li><strong>Hetzner Online GmbH</strong> (Germany) hosts the relay server in a data centre in the European Union.</li>
+<li><strong>Apple</strong> distributes the iOS app and delivers iPhone notifications, if enabled. It sees that a notification reached the device, not who sent it or what it says.</li>
+<li><strong>Google</strong> distributes the Android app and delivers Android notifications through Firebase Cloud Messaging, if enabled. It receives the token and the app&rsquo;s Firebase installation ID and sees that a notification and a message count reached the device, not who sent it or what it says.</li>
+<li><strong>GitHub</strong> hosts this website. Like any web host, it processes visitors&rsquo; IP addresses in its server logs. The website sets no cookies and loads nothing from other servers.</li>
+</ul>
+
+<h2>Your control</h2>
+<p>You can delete messages, contacts and groups in the app. Privacy &rarr; Delete my identity permanently erases your keys, contacts and settings from the device and deletes your mailboxes on the server. Because we don&rsquo;t know who you are, we can&rsquo;t match a request to your data, so deletion happens in the app. Under data protection law you may also contact us or your data protection authority.</p>
+
+<h2>Requests from authorities</h2>
+<p>We can&rsquo;t hand over message content, because we never have it in readable form. We can only provide what the server holds at that moment, as described above.</p>
+
+<h2>Children</h2>
+<p>Ghost Talk is not intended for children under 13.</p>
+
+<h2>Changes</h2>
+<p>Changes to this policy are published on this page, and the date at the top shows the latest one. The source code of the app and the server is public: <a href="https://github.com/popoviclazar/ghostecc">github.com/popoviclazar/ghostecc</a>.</p>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="36" height="36">Ghost Talk</a>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Terms of use</a>
+      <a href="support.html">Support</a>
+      <a href="https://github.com/popoviclazar/ghostecc">Source code</a>
+      <a href="https://apps.apple.com/app/id6826897860">App Store</a>
+    </nav>
+    <p class="quiet">&copy; <span data-year>2026</span> Ghost Talk. This website uses no cookies, analytics or third-party content.</p>
+  </div>
+</footer>
+</body>
+</html>
