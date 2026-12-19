@@ -51,7 +51,7 @@
 
 <h2>On your device</h2>
 <ul>
-<li>Your identity key and cryptographic state, your contacts with the names you give them, mailbox keys and settings. They stay on that device only, without sync or backups: on iPhone in the iOS Keychain (no iCloud), on Android encrypted with a key from the Android Keystore, in a folder excluded from backups and device transfers.</li>
+<li>Your identity key and cryptographic state, your contacts with the names you give them, mailbox keys and settings. They stay on that device only, without sync or backups: on iPhone and iPad in the iOS Keychain (no iCloud), on Android encrypted with a key from the Android Keystore, in a folder excluded from backups and device transfers.</li>
 <li>Messages, photos, voice messages and files exist only in the app&rsquo;s memory, for 24 hours at most, and are never written to storage. Voice messages are recorded straight into memory. Location and camera data are removed from photos before sending. A received file leaves the app only if you save or share it.</li>
 <li>The camera and microphone are used only while you scan an invitation or safety code, or record a voice message, and only with your permission. QR codes are read on the device.</li>
 <li>Groups you belong to (name, members and their public keys) are stored only on your device. The server doesn&rsquo;t know a group exists: each group message is encrypted and sent separately to every member.</li>
@@ -66,7 +66,7 @@
 <li><strong>Invitation codes:</strong> when you create an invitation, the app also stores the invitation link, encrypted with a key derived from a 10-character code, under a lookup value derived from the same code. The code itself never reaches the server, so it can&rsquo;t read the link. This is deleted when the invitation is used or cancelled, and after 24 hours at most.</li>
 <li><strong>Contact address</strong>, only if you turn it on: a mailbox that accepts only contact requests, and the address link encrypted with a key derived from a 10-character code, exactly like an invitation code. The code is kept for 30 days at most and renewed by the app while the address is on; changing or turning off the address deletes it at once. Requests are encrypted for you (the server sees neither the name nor the note) and wait on the server until your app fetches them, for 7 days at most. The server limits how many requests one address receives.</li>
 <li><strong>Messages:</strong> encrypted messages, kept only in the server&rsquo;s memory until your contact fetches them, for 24 hours at most. They are never written to disk.</li>
-<li><strong>Notifications</strong>, only if you turn them on: your device&rsquo;s notification token (Apple&rsquo;s on iPhone, a Firebase Cloud Messaging token on Android), kept only in memory so the server can say &ldquo;New message&rdquo; and how many there are. The notification never contains a name, Ghost ID or content. Turning notifications off removes the token.</li>
+<li><strong>Notifications</strong>, only if you turn them on: your device&rsquo;s notification token (Apple&rsquo;s on iPhone and iPad, a Firebase Cloud Messaging token on Android), kept only in memory so the server can say &ldquo;New message&rdquo; and how many there are. The notification never contains a name, Ghost ID or content. Turning notifications off removes the token.</li>
 <li><strong>Technical data:</strong> like any internet service, the server sees the IP address, time and size of encrypted requests. The IP address is used in memory to prevent abuse. There are no access logs; an IP address can appear only in system error records, which are deleted automatically within 7 days.</li>
 </ul>
 
@@ -76,7 +76,7 @@
 <h2>Service providers</h2>
 <ul>
 <li><strong>Hetzner Online GmbH</strong> (Germany) hosts the relay server in a data centre in the European Union.</li>
-<li><strong>Apple</strong> distributes the iOS app and delivers iPhone notifications, if enabled. It sees that a notification reached the device, not who sent it or what it says.</li>
+<li><strong>Apple</strong> distributes the iOS app and delivers iPhone and iPad notifications, if enabled. It sees that a notification reached the device, not who sent it or what it says.</li>
 <li><strong>Google</strong> distributes the Android app and delivers Android notifications through Firebase Cloud Messaging, if enabled. It receives the token and the app&rsquo;s Firebase installation ID and sees that a notification and a message count reached the device, not who sent it or what it says.</li>
 <li><strong>GitHub</strong> hosts this website. Like any web host, it processes visitors&rsquo; IP addresses in its server logs. The website sets no cookies and loads nothing from other servers.</li>
 </ul>
